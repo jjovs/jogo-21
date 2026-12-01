@@ -24,3 +24,6 @@ copiada automaticamente no build.
 - **Jogo** — controla o fluxo; **Form1** é só a interface.
 
 Conceitos aplicados: encapsulamento, construtores, associação, herança.
+
+## Vídeo
+Demonstração: https://youtu.be/SZYc2syJlrI
