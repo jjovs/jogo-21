@@ -1,6 +1,6 @@
 # Jogo de 21 (Blackjack) — C# / Windows Forms
 
-Trabalho prático de Programação Orientada a Objetos — UNIFESP (BCT, ênfase em Ciência da Computação).
+Trabalho prático de Programação Orientada a Objetos — UNIFESP (BCT).
 
 Jogo offline de 21 (Blackjack): o jogador joga contra a banca, que tem lógica
 automática de decisão. Interface em Windows Forms com mesa de cassino e cartas
